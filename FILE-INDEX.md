@@ -19,7 +19,7 @@ Artifact files only (source code, sessions/, memory/ excluded - see `~/.claude/r
 
 | File | Retention | Description |
 |------|-----------|-------------|
-| `nifty-bouncing-sedgewick.md` | reference | Original build plan from the 2026-01-25 session (executed) |
+| `build-bread-pwa-COMPLETED.md` | reference | Original build plan from the 2026-01-25 session (executed) |
 
 ## scripts/
 
